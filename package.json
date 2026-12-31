@@ -9,9 +9,12 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "@babel/runtime": "^8.1.8",
     "next": "^16.4.5",
+    "notion-client": "^8.0.8",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "react-notion-x": "^8.0.8"
   },
   "devDependencies": {
     "@types/node": "^20",
